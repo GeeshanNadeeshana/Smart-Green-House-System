@@ -53,6 +53,7 @@ void setup() {
 }
 
 void loop() {
+  //start to  run Blynk
   Blynk.run();
 
   // DHT11 readings
@@ -106,13 +107,13 @@ void loop() {
   Blynk.virtualWrite(V5, batteryPercent);
   Blynk.virtualWrite(V6, lightValue);
 
-  // Control Water pump and Fan
+  // Control Water pump 
   if (soilPercent < 70) {
   digitalWrite(PUMP_PIN, LOW); // turn pump ON
   } else {
     digitalWrite(PUMP_PIN, HIGH);  // turn pump OFF
   }
-
+  // Control fan
   if (temp > 30 || hum > 75) { 
   digitalWrite(FAN_PIN, LOW); // turn fan ON
   } else if(temp < 26 && hum < 65){
