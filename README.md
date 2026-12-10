@@ -1,6 +1,6 @@
 # Smart Greenhouse Monitoring and Automation
 
-## 📖 Project Overview
+## Project Overview
 
 The Smart Greenhouse Monitoring and Automation System is an Internet of Things (IoT) based solution designed to monitor environmental conditions and automate greenhouse operations.
 
@@ -10,7 +10,7 @@ The project integrates automation, renewable energy, and remote monitoring techn
 
 ---
 
-## 🎯 Project Objectives
+## Project Objectives
 
 - Monitor temperature and humidity
 - Monitor soil moisture levels
@@ -24,7 +24,7 @@ The project integrates automation, renewable energy, and remote monitoring techn
 
 ---
 
-## 🛠 Hardware Components
+## Hardware Components
 
 | Component | Purpose |
 |------------|-----------|
@@ -41,7 +41,7 @@ The project integrates automation, renewable energy, and remote monitoring techn
 
 ---
 
-## 💻 Software Requirements
+## Software Requirements
 
 - Arduino IDE
 - ESP32 Board Package
@@ -51,56 +51,56 @@ The project integrates automation, renewable energy, and remote monitoring techn
 
 ---
 
-## ⚙️ System Features
+## System Features
 
-### 🌡 Temperature and Humidity Monitoring
+### Temperature and Humidity Monitoring
 
 - Real-time temperature monitoring
 - Real-time humidity monitoring
 - Data visualization through Blynk Dashboard
 
-### 💧 Soil Moisture Monitoring
+### Soil Moisture Monitoring
 
 - Soil moisture measurement
 - Moisture percentage calculation
 - Real-time dashboard updates
 
-### 🚿 Automatic Irrigation System
+### Automatic Irrigation System
 
 - Automatic pump activation
 - Water-saving irrigation control
 - Threshold-based automation
 
-### 🛢 Water Tank Monitoring
+### Water Tank Monitoring
 
 - Ultrasonic-based water level monitoring
 - Water level percentage display
 - Low-level monitoring
 
-### ☀️ Light Intensity Monitoring
+### Light Intensity Monitoring
 
 - LDR-based light level detection
 - Real-time monitoring
 
-### 🌬 Fan Control System
+### Fan Control System
 
 - Automatic cooling fan activation
 - Temperature-based control
 - Manual control through Blynk
 
-### 🔋 Battery Monitoring
+### Battery Monitoring
 
 - Battery voltage measurement
 - Remaining battery percentage calculation
 
-### 🌞 Solar Power Integration
+### Solar Power Integration
 
 - Solar charging support
 - Sustainable greenhouse operation
 
 ---
 
-## 📡 Blynk Dashboard Features
+## Blynk Dashboard Features
 
 - Temperature Gauge
 - Humidity Display
@@ -114,14 +114,14 @@ The project integrates automation, renewable energy, and remote monitoring techn
 
 ---
 
-## 🔌 Circuit Diagram
+## Circuit Diagram
 
 ![Circuit Diagram](Circuit_Diagram/CircuitDiagram.png)
 
 
 ---
 
-## 📸 Project Images
+## Project Images
 ![Circuit](Circuit/img1.jpeg)
 
 )
@@ -133,7 +133,7 @@ The project integrates automation, renewable energy, and remote monitoring techn
 ![Blynk Dashboard](Mobile&Web_Dashboards/MobileDashboard.jpeg)
 
 
-## 🔄 Working Principle
+## Working Principle
 
 1. Sensors collect environmental data.
 2. ESP32 processes sensor readings.
@@ -145,7 +145,7 @@ The project integrates automation, renewable energy, and remote monitoring techn
 
 ---
 
-## ✅ Advantages
+## Advantages
 
 - Automated Irrigation
 - Remote Monitoring
@@ -157,7 +157,7 @@ The project integrates automation, renewable energy, and remote monitoring techn
 
 ---
 
-## 🚀 Future Improvements
+## Future Improvements
 
 - NPK Sensor Integration
 - pH Monitoring System
@@ -170,7 +170,7 @@ The project integrates automation, renewable energy, and remote monitoring techn
 
 ---
 
-## 📂 Repository Structure
+## Repository Structure
 
 ```text
 smart-greenhouse-monitoring-system/
@@ -185,7 +185,7 @@ smart-greenhouse-monitoring-system/
 
 ---
 
-## 📄 Documentation
+## Documentation
 
 The complete project report is available in:
 
@@ -195,7 +195,7 @@ Documentation/SMART GREENHOUSE MONITORING AND AUTOMATION SYSTEM.pdf
 
 ---
 
-## 👨‍💻 Author
+## Author
 
 **Geeshan Nadeeshana**
 
@@ -215,6 +215,6 @@ LinkedIn: https://www.linkedin.com/in/GeeshanNadeeshana
 
 ---
 
-## 📜 License
+## License
 
 This project is licensed under the MIT License.
