@@ -122,7 +122,9 @@ The project integrates automation, renewable energy, and remote monitoring techn
 ---
 
 ## Project Images
-![Circuit](Circuit/img1.jpeg)
+![Circuit](Circuit/Img1.jpeg)
+![Circuit](Circuit/Img3.jpeg)
+![Circuit](Circuit/Img4.jpeg)
 
 )
 
